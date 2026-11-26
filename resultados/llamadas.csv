@@ -1,0 +1,13 @@
+caso,n,llamadas,estados_distintos,repetidas
+principal,64,2208,2208,0
+principal,128,8512,8512,0
+principal,256,33408,33408,0
+principal,512,132352,132352,0
+principal,1024,526848,526848,0
+estres,4,139,24,115
+estres,5,503,35,468
+estres,6,1847,48,1799
+estres,7,6863,63,6800
+estres,8,25739,80,25659
+estres,9,97239,99,97140
+estres,10,369511,120,369391
